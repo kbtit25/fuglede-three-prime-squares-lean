@@ -18,6 +18,11 @@ point has exactly one representation as the sum of one element from each set.
 
 namespace FugledeThreeSquares
 
+attribute [-instance] PaqBRC.ParallelS4.instNeZeroNatHPowOfNat_paqBRC_1
+  PaqBRC.ParallelS4.instNeZeroNatHPowOfNat_paqBRC_2
+  PaqBRC.ParallelS4.instNeZeroNatHPowOfNat_paqBRC
+  PaqBRC.SquareStar.instNeZeroNatHPowOfNat_paqBRC
+
 /-- No cardinality, relative prime size, or additional spectral hypothesis. -/
 theorem spectral_iff_tiles {p q r : ℕ} [NeZero p] [NeZero q] [NeZero r]
     (hp : p.Prime) (hq : q.Prime) (hr : r.Prime)
