@@ -1,0 +1,106 @@
+version: 'v0.4'
+project:
+  name: 'Fuglede’s conjecture for three prime squares'
+  description: >-
+    The ordinary spectral-set and translational-tiling conditions are equivalent
+    for every nonempty subset of the finite cyclic group of order p²q²r², for
+    arbitrary pairwise distinct primes p, q and r, including two. The proof uses
+    exact spectral-pair descent in prime-power coordinates and actual Fourier
+    projection and cyclotomic arguments, with explicit complement lifts.
+  authors: ['鼠田源五郎']
+  license: 'CC-BY-4.0'
+  responsible_maintainers: ['鼠田源五郎']
+classification:
+  arxiv: ['math.CA', 'math.NT']
+  msc2020: ['42A63', '43A25', '05B45']
+sources:
+  - title: 'Fuglede’s Conjecture in Cyclic Groups of Order p²q²r²'
+    authors: ['鼠田源五郎']
+    id: 'doi:10.5281/zenodo.25660455'
+    location: 'https://doi.org/10.5281/zenodo.25660455'
+    type: preprint
+    relationship: formalizes
+    license: 'CC-BY-4.0'
+    author_endorsement: participated
+    note: 'The paper and formal proof were developed together under the author’s direction. The original final proof theorem is PaqBRC.SquareBatch79C2.cyclic_spectral_iff_tiles79.'
+  - title: 'Fuglede’s conjecture in the cyclic group of order P²Q²R'
+    authors: ['鼠田源五郎']
+    id: 'doi:10.5281/zenodo.24957948'
+    location: 'https://doi.org/10.5281/zenodo.24957948'
+    type: preprint
+    relationship: background
+    note: 'Earlier squarefree-third-axis result. Its formal proof is used as a smaller-group endpoint.'
+  - title: 'Fuglede’s conjecture on cyclic groups of orders p^nm and p^nq^am'
+    authors: ['Ali Uyar']
+    id: 'doi:10.5281/zenodo.25109611'
+    location: 'https://doi.org/10.5281/zenodo.25109611'
+    type: preprint
+    relationship: background
+    note: 'Common-complement theorems are used in their stated ranges; vendored Lean code retains its Apache-2.0 licence and attribution.'
+  - title: 'Reduction of integer tiles via CRT and base-p digits'
+    authors: ['Chunlin Li', 'Jie Wu', 'Wenchuan Hu', 'Chao Wang', 'Erxiao Wang', 'Fuhai Zhu']
+    id: 'arXiv:2609.14026v2'
+    location: 'https://arxiv.org/abs/2609.14026v2'
+    type: preprint
+    relationship: background
+    note: 'CRT and CM necessity in the reverse direction.'
+  - title: 'Tiling the integers with translates of one finite set'
+    authors: ['Ethan M. Coven', 'Aaron Meyerowitz']
+    id: 'doi:10.1006/jabr.1998.7628'
+    relationship: background
+  - title: 'The spectral set conjecture and multiplicative properties of roots of polynomials'
+    authors: ['Izabella Łaba']
+    id: 'doi:10.1112/S0024610702003149'
+    relationship: background
+  - title: 'Fuglede’s conjecture holds on Z_{p^a q^b}'
+    authors: ['Zi-Jian Song', 'Wei-Jie Wang']
+    id: 'arXiv:2611.38476v1'
+    relationship: background
+related_formalizations: []
+status:
+  scope: >-
+    The literal cyclic theorem for exactly three squared, distinct prime factors,
+    both implications, arbitrary nonempty subsets. The positive-modulus instances
+    are redundant under primality. No statement about arbitrary prime exponents,
+    Euclidean higher-dimensional conjectures, or independent peer review is made.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ['propext', 'Classical.choice', 'Quot.sound']
+  main_results: ['FugledeThreeSquares.spectral_iff_tiles']
+automation:
+  methods:
+    - method: agent
+      models: ['OpenAI GPT research and formalization agents']
+      framework: 'ChatGPT and Codex-assisted research and Lean formalization'
+      tool_setup: 'AI-assisted proof development, proof auditing, Lean 4.35.0 with Mathlib, compiler-driven formalization iterations'
+      cost:
+        wall_time: 'Several weeks of research and formalization iterations; not separately tracked'
+        spend_usd: 'Subscription-based; not tracked for this theorem'
+        hardware: 'Cloud development and remote Lean builds'
+  spend_usd: 'Not tracked'
+  notes: 'The human author directed the research program. AI agents developed and reviewed mathematical proofs, implemented the Lean code, and prepared the paper. The original compiled proof and publication precede this mechanical module-format migration.'
+fidelity:
+  divergences: >-
+    The Challenge expresses the literal cyclic Fourier spectral-pair and unique
+    sum-representation tiling predicates directly, rather than importing the
+    implementation predicates. The Solution bridges to the published theorem.
+    The migration changes module headers and declaration exposure rather than the
+    mathematical argument. Independent migration replay has not yet been completed.
+review:
+  status: agent-reviewed
+  reviewers: ['Independent AI-assisted proof and integration checks']
+  notes: >-
+    The original Batch79 compilation passed, with standard-axiom output for the
+    literal equivalence and both directions. The exact original proof closure and
+    logs are published with the preprint. This module-system snapshot is an
+    independent mechanical-verification candidate, not a claim that Palomar has
+    previously accepted it or that the manuscript has been human-peer-reviewed.
+alignment:
+  namespace: FugledeThreeSquares
+  statements:
+    - source: 'Theorem 1.1, Zenodo v4; formal statement in Section 11'
+      lean: FugledeThreeSquares.spectral_iff_tiles
+      module: Solution
+      status: adapted
+      note: 'Exact published theorem type expressed with explicit standard character sums, equal cardinality, and unique translational tiling. The original theorem has no extra residual hypotheses. This migrated wrapper awaits independent verification.'
+acknowledgements: 'Lean, Mathlib, and the mathematical sources and earlier formalisations identified in the manuscript; the Uyar code retains its original licence in PaqBRC/UyarCyclic/LICENSE.'
