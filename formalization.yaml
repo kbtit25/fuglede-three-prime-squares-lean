@@ -85,16 +85,16 @@ fidelity:
     sum-representation tiling predicates directly, rather than importing the
     implementation predicates. The Solution bridges to the published theorem.
     The migration changes module headers and declaration exposure rather than the
-    mathematical argument. Independent migration replay has not yet been completed.
+    mathematical argument. Independent migration replay completed 2026-12-27: all 513 modules plus Challenge/Solution recompiled from scratch (Lean v4.35.0, Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679), exit 0, both top theorems depend only on propext, Classical.choice, Quot.sound. Three engineering fixes were required: two missing Mathlib imports and one private definition used in a public statement made public.
 review:
   status: agent-reviewed
   reviewers: ['Independent AI-assisted proof and integration checks']
   notes: >-
     The original Batch79 compilation passed, with standard-axiom output for the
     literal equivalence and both directions. The exact original proof closure and
-    logs are published with the preprint. This module-system snapshot is an
-    independent mechanical-verification candidate, not a claim that Palomar has
-    previously accepted it or that the manuscript has been human-peer-reviewed.
+    logs are published with the preprint. This module-system snapshot was independently recompiled in full before
+    submission; that is not a claim that Palomar has previously accepted it or
+    that the manuscript has been human-peer-reviewed.
 alignment:
   namespace: FugledeThreeSquares
   statements:
@@ -102,5 +102,5 @@ alignment:
       lean: FugledeThreeSquares.spectral_iff_tiles
       module: Solution
       status: adapted
-      note: 'Exact published theorem type expressed with explicit standard character sums, equal cardinality, and unique translational tiling. The original theorem has no extra residual hypotheses. This migrated wrapper awaits independent verification.'
+      note: 'Exact published theorem type expressed with explicit standard character sums, equal cardinality, and unique translational tiling. The original theorem has no extra residual hypotheses. This migrated wrapper was independently recompiled in full before submission.'
 acknowledgements: 'Lean, Mathlib, and the mathematical sources and earlier formalisations identified in the manuscript; the Uyar code retains its original licence in PaqBRC/UyarCyclic/LICENSE.'

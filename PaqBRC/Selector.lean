@@ -1,5 +1,7 @@
 module
 
+import Mathlib.Algebra.BigOperators.Ring.Finset
+
 public import Mathlib.Basic.Complex.BigOperators
 public import Mathlib.Data.Fintype.Card
 

@@ -1,5 +1,7 @@
 module
 
+import Mathlib.LinearAlgebra.Matrix.Nondegenerate
+
 public import Mathlib.LinearAlgebra.Vandermonde
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import Mathlib.Analysis.Complex.Basic

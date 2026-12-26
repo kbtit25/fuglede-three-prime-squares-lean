@@ -88,7 +88,7 @@ variable {p q r : ℕ} [NeZero p] [NeZero q] [NeZero r]
 
 /-! ## 1. 原始系数图册（53B chart/peel 的中心为正版） -/
 
-private noncomputable def ζ (n : ℕ) [NeZero n] : ℂ :=
+noncomputable def ζ (n : ℕ) [NeZero n] : ℂ :=
   ZMod.stdAddChar (1 : ZMod n)
 
 private noncomputable def row (n : ℕ) [NeZero n] (s : ℕ)
